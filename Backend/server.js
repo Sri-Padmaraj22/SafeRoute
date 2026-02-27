@@ -10,10 +10,12 @@ import { dijkstra } from "./services/dijkstra.js";
 import { calculateRisk } from "./services/riskEngine.js";
 import sosRouter from './sos.js'
 import User from './models/User.js';
+import dotenv from 'dotenv';
+dotenv.config();
 const app = express();
 app.use(cors());
 app.use(express.json());
-mongoose.connect("mongodb://127.0.0.1:27017/safe_route");
+mongoose.connect(process.env.MONGO_URI);
 app.use("/auth", authRoutes);
 app.use("/sos", sosRouter);
 app.use("/auth", authRoutes);
