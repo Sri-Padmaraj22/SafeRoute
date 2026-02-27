@@ -1,0 +1,43 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.mode-box {
+  position: absolute;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1000;
+  background: white;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.mode-box button {
+  margin: 5px;
+  padding: 8px 15px;
+  border: none;
+  background: #ddd;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.mode-box button.active {
+  background: #2c7be5;
+  color: white;
+}
+
+.sos-btn {
+  position: absolute;
+  bottom: 30px;
+  right: 30px;
+  z-index: 1000;
+  background: red;
+  color: white;
+  border: none;
+  padding: 20px;
+  border-radius: 50%;
+  font-size: 24px;
+  cursor: pointer;
+}

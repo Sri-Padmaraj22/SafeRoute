@@ -1,0 +1,22 @@
+[
+  { "from": "A", "to": "B", "distance": 4, "crime": 0.5, "lighting": 0.5, "crowd": 0.5, "cctv": 0.3 },
+  { "from": "A", "to": "C", "distance": 6, "crime": 0.1, "lighting": 0.9, "crowd": 0.8, "cctv": 0.9 },
+  { "from": "B", "to": "D", "distance": 3, "crime": 0.6, "lighting": 0.4, "crowd": 0.4, "cctv": 0.2 },
+  { "from": "B", "to": "E", "distance": 5, "crime": 0.2, "lighting": 0.8, "crowd": 0.9, "cctv": 0.7 },
+  { "from": "C", "to": "F", "distance": 2, "crime": 0.8, "lighting": 0.2, "crowd": 0.2, "cctv": 0.1 },
+  { "from": "C", "to": "G", "distance": 4, "crime": 0.3, "lighting": 0.8, "crowd": 0.7, "cctv": 0.8 },
+  { "from": "D", "to": "H", "distance": 4, "crime": 0.4, "lighting": 0.7, "crowd": 0.6, "cctv": 0.6 },
+  { "from": "E", "to": "H", "distance": 3, "crime": 0.1, "lighting": 0.9, "crowd": 0.9, "cctv": 0.9 },
+  { "from": "F", "to": "I", "distance": 3, "crime": 0.7, "lighting": 0.3, "crowd": 0.2, "cctv": 0.2 },
+  { "from": "G", "to": "I", "distance": 2, "crime": 0.2, "lighting": 0.8, "crowd": 0.8, "cctv": 0.7 },
+  { "from": "H", "to": "J", "distance": 5, "crime": 0.3, "lighting": 0.7, "crowd": 0.7, "cctv": 0.6 },
+  { "from": "I", "to": "J", "distance": 3, "crime": 0.1, "lighting": 0.9, "crowd": 0.9, "cctv": 0.9 },
+  { "from": "J", "to": "K", "distance": 4, "crime": 0.5, "lighting": 0.6, "crowd": 0.5, "cctv": 0.5 },
+  { "from": "K", "to": "L", "distance": 3, "crime": 0.2, "lighting": 0.8, "crowd": 0.7, "cctv": 0.7 },
+  { "from": "L", "to": "M", "distance": 2, "crime": 0.1, "lighting": 0.9, "crowd": 0.8, "cctv": 0.9 },
+  { "from": "M", "to": "N", "distance": 4, "crime": 0.6, "lighting": 0.4, "crowd": 0.5, "cctv": 0.4 },
+  { "from": "N", "to": "O", "distance": 3, "crime": 0.3, "lighting": 0.7, "crowd": 0.6, "cctv": 0.6 },
+  { "from": "A", "to": "F", "distance": 7, "crime": 0.2, "lighting": 0.9, "crowd": 0.8, "cctv": 0.8 },
+  { "from": "B", "to": "G", "distance": 6, "crime": 0.3, "lighting": 0.7, "crowd": 0.7, "cctv": 0.7 },
+  { "from": "C", "to": "H", "distance": 5, "crime": 0.1, "lighting": 0.9, "crowd": 0.9, "cctv": 0.9 }
+]

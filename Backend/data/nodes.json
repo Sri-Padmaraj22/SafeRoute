@@ -1,0 +1,17 @@
+[
+  { "id": "N", "name": "University", "lat": 9.925, "lng": 78.105 },
+  { "id": "H", "name": "IT Park", "lat": 9.920, "lng": 78.125 },
+  { "id": "E", "name": "Shopping Mall", "lat": 9.915, "lng": 78.115 },
+  { "id": "M", "name": "Metro Stop", "lat": 9.915, "lng": 78.095 },
+  { "id": "D", "name": "City School", "lat": 9.910, "lng": 78.105 },
+  { "id": "B", "name": "Railway Station", "lat": 9.905, "lng": 78.110 },
+  { "id": "I", "name": "Main Market", "lat": 9.905, "lng": 78.125 },
+  { "id": "A", "name": "Bus Stand", "lat": 9.900, "lng": 78.100 },
+  { "id": "K", "name": "Temple Street", "lat": 9.900, "lng": 78.130 },
+  { "id": "C", "name": "Government Hospital", "lat": 9.895, "lng": 78.120 },
+  { "id": "J", "name": "Police Station", "lat": 9.895, "lng": 78.095 },
+  { "id": "F", "name": "Central Park", "lat": 9.890, "lng": 78.110 },
+  { "id": "L", "name": "Lake View", "lat": 9.880, "lng": 78.115 },
+  { "id": "G", "name": "Residential Area", "lat": 9.885, "lng": 78.100 },
+  { "id": "O", "name": "Industrial Area", "lat": 9.930, "lng": 78.120 }
+]
